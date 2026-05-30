@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="arka_plan">#121212</color> <color name="kart_rengi">#1E1E1E</color> <color name="yazio_yesili">#2ECC71</color> <color name="yazi_beyaz">#FFFFFF</color>
+    <color name="yazi_gri">#9E9E9E</color>
+</resources>

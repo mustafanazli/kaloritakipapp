@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/arka_plan"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hoş Geldin!"
+            android:textColor="@color/yazi_beyaz"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="32dp"
+            android:layout_marginBottom="32dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cinsiyetiniz"
+            android:textColor="@color/yazi_gri"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/rgCinsiyet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+            <RadioButton
+                android:id="@+id/rbErkek"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Erkek"
+                android:textColor="@color/yazi_beyaz"
+                android:checked="true"
+                android:buttonTint="@color/yazio_yesili"/>
+            <RadioButton
+                android:id="@+id/rbKadin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Kadın"
+                android:textColor="@color/yazi_beyaz"
+                android:layout_marginStart="16dp"
+                android:buttonTint="@color/yazio_yesili"/>
+        </RadioGroup>
+
+        <EditText
+            android:id="@+id/editYas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Yaşınız (Örn: 22)"
+            android:textColorHint="@color/yazi_gri"
+            android:textColor="@color/yazi_beyaz"
+            android:backgroundTint="@color/yazio_yesili"
+            android:inputType="number"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText
+            android:id="@+id/editBoy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Boyunuz (cm) (Örn: 180)"
+            android:textColorHint="@color/yazi_gri"
+            android:textColor="@color/yazi_beyaz"
+            android:backgroundTint="@color/yazio_yesili"
+            android:inputType="number"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText
+            android:id="@+id/editKilo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Kilonuz (kg) (Örn: 75)"
+            android:textColorHint="@color/yazi_gri"
+            android:textColor="@color/yazi_beyaz"
+            android:backgroundTint="@color/yazio_yesili"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Günlük Aktivite Seviyeniz"
+            android:textColor="@color/yazi_gri"
+            android:layout_marginBottom="8dp"/>
+
+        <Spinner
+            android:id="@+id/spinnerAktivite"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:backgroundTint="@color/yazio_yesili"
+            android:popupBackground="@color/arka_plan"
+            android:layout_marginBottom="32dp"/>
+
+        <Button
+            android:id="@+id/btnKaydetVeBasla"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Hesapla ve Başla"
+            android:textColor="@color/yazi_beyaz"
+            android:backgroundTint="@color/yazio_yesili"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+</ScrollView>

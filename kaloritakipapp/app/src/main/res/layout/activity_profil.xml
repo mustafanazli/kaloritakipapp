@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#121212">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="20dp"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="👤 Profilim"
+                    android:textColor="#FFFFFF"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:layout_centerVertical="true"/>
+                <TextView
+                    android:id="@+id/textDuzenle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Düzenle ✏️"
+                    android:textColor="#3498DB"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:padding="8dp"
+                    android:background="?android:attr/selectableItemBackgroundBorderless"/>
+            </RelativeLayout>
+
+            <TextView
+                android:id="@+id/textProfilAdSoyad"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="24dp"
+                android:text="Ad Soyad Yükleniyor..."
+                android:textColor="#FFFFFF"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:gravity="center"/>
+
+            <LinearLayout
+                android:id="@+id/layoutGorunum"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/kart_tasarimi" android:padding="16dp" android:layout_marginBottom="12dp" android:orientation="horizontal" android:gravity="center_vertical" android:elevation="4dp">
+                    <TextView android:layout_width="30dp" android:layout_height="wrap_content" android:text="⚖️" android:textSize="20sp"/>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Kilo:" android:textColor="#888888" android:textSize="15sp" android:layout_marginStart="8dp"/>
+                    <TextView android:id="@+id/tvProfilKilo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0 kg" android:textColor="#FFFFFF" android:textSize="18sp" android:textStyle="bold"/>
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/kart_tasarimi" android:padding="16dp" android:layout_marginBottom="12dp" android:orientation="horizontal" android:gravity="center_vertical" android:elevation="4dp">
+                    <TextView android:layout_width="30dp" android:layout_height="wrap_content" android:text="📏" android:textSize="20sp"/>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Boy:" android:textColor="#888888" android:textSize="15sp" android:layout_marginStart="8dp"/>
+                    <TextView android:id="@+id/tvProfilBoy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0 cm" android:textColor="#FFFFFF" android:textSize="18sp" android:textStyle="bold"/>
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/kart_tasarimi" android:padding="16dp" android:layout_marginBottom="12dp" android:orientation="horizontal" android:gravity="center_vertical" android:elevation="4dp">
+                    <TextView android:layout_width="30dp" android:layout_height="wrap_content" android:text="🎂" android:textSize="20sp"/>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Yaş:" android:textColor="#888888" android:textSize="15sp" android:layout_marginStart="8dp"/>
+                    <TextView android:id="@+id/tvProfilYas" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textColor="#FFFFFF" android:textSize="18sp" android:textStyle="bold"/>
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/kart_tasarimi" android:padding="16dp" android:layout_marginBottom="12dp" android:orientation="horizontal" android:gravity="center_vertical" android:elevation="4dp">
+                    <TextView android:layout_width="30dp" android:layout_height="wrap_content" android:text="🎯" android:textSize="20sp"/>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Günlük Hedef:" android:textColor="#F39C12" android:textSize="15sp" android:textStyle="bold" android:layout_marginStart="8dp"/>
+                    <TextView android:id="@+id/tvProfilHedef" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0 kcal" android:textColor="#F39C12" android:textSize="20sp" android:textStyle="bold"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layoutDuzenle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone"
+                android:background="@drawable/kart_tasarimi"
+                android:padding="20dp"
+                android:elevation="6dp">
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Mevcut Kilo (kg)" android:textColor="#888888" android:textSize="13sp" android:layout_marginBottom="6dp"/>
+                <EditText android:id="@+id/editProfilKilo" android:layout_width="match_parent" android:layout_height="50dp" android:textColor="#FFFFFF" android:inputType="numberDecimal" android:background="@drawable/kart_tasarimi" android:backgroundTint="#1AFFFFFF" android:paddingHorizontal="16dp" android:layout_marginBottom="16dp"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Boy (cm)" android:textColor="#888888" android:textSize="13sp" android:layout_marginBottom="6dp"/>
+                <EditText android:id="@+id/editProfilBoy" android:layout_width="match_parent" android:layout_height="50dp" android:textColor="#FFFFFF" android:inputType="number" android:background="@drawable/kart_tasarimi" android:backgroundTint="#1AFFFFFF" android:paddingHorizontal="16dp" android:layout_marginBottom="16dp"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Yaş" android:textColor="#888888" android:textSize="13sp" android:layout_marginBottom="6dp"/>
+                <EditText android:id="@+id/editProfilYas" android:layout_width="match_parent" android:layout_height="50dp" android:textColor="#FFFFFF" android:inputType="number" android:background="@drawable/kart_tasarimi" android:backgroundTint="#1AFFFFFF" android:paddingHorizontal="16dp" android:layout_marginBottom="16dp"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Günlük Hedef Kalori (kcal)" android:textColor="#F39C12" android:textSize="13sp" android:textStyle="bold" android:layout_marginBottom="6dp"/>
+                <EditText android:id="@+id/editProfilHedefKalori" android:layout_width="match_parent" android:layout_height="50dp" android:textColor="#F39C12" android:textStyle="bold" android:inputType="number" android:background="@drawable/kart_tasarimi" android:backgroundTint="#1AF39C12" android:paddingHorizontal="16dp" android:layout_marginBottom="24dp"/>
+
+                <Button android:id="@+id/btnProfilGuncelle" android:layout_width="match_parent" android:layout_height="60dp" android:text="DEĞİŞİKLİKLERİ KAYDET" android:backgroundTint="#2ECC71" android:textColor="#FFFFFF" android:textSize="16sp" android:textStyle="bold" app:cornerRadius="12dp" android:elevation="4dp"/>
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnCikisYap"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="ÇIKIŞ YAP 🚪"
+                android:backgroundTint="#1AE74C3C"
+                android:textColor="#E74C3C"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginTop="32dp"
+                android:layout_marginBottom="16dp"
+                app:cornerRadius="12dp"
+                android:elevation="0dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:background="#1E1E1E"
+        android:elevation="8dp"
+        android:orientation="horizontal"
+        android:weightSum="2">
+
+        <LinearLayout
+            android:id="@+id/navGunluk"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📖" android:textSize="22sp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Günlük" android:textColor="#888888" android:textSize="12sp" android:textStyle="bold"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/navProfil"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="👤" android:textSize="22sp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Profil" android:textColor="@color/yazio_yesili" android:textSize="12sp" android:textStyle="bold"/>
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

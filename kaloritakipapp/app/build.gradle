@@ -1,0 +1,57 @@
+plugins {
+    alias(libs.plugins.android.application)
+}
+
+android {
+    namespace 'com.info.kaloritakip'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "com.info.kaloritakip"
+        minSdk 24
+        targetSdk 36
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        def secretsFile = rootProject.file("secrets.properties")
+        def secrets = new Properties()
+        if (secretsFile.exists()) {
+            secrets.load(new FileInputStream(secretsFile))
+        }
+        buildConfigField "String", "FATSECRET_CLIENT_ID",     "\"${secrets.getProperty('FATSECRET_CLIENT_ID', '')}\""
+        buildConfigField "String", "FATSECRET_CLIENT_SECRET", "\"${secrets.getProperty('FATSECRET_CLIENT_SECRET', '')}\""
+        buildConfigField "String", "GEMINI_API_KEY",          "\"${secrets.getProperty('GEMINI_API_KEY', '')}\""
+        buildConfigField "String", "EMAILJS_SERVICE_ID",      "\"${secrets.getProperty('EMAILJS_SERVICE_ID', '')}\""
+        buildConfigField "String", "EMAILJS_TEMPLATE_ID",     "\"${secrets.getProperty('EMAILJS_TEMPLATE_ID', '')}\""
+        buildConfigField "String", "EMAILJS_USER_ID",         "\"${secrets.getProperty('EMAILJS_USER_ID', '')}\""
+        buildConfigField "String", "EMAILJS_ACCESS_TOKEN",    "\"${secrets.getProperty('EMAILJS_ACCESS_TOKEN', '')}\""
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
+
+dependencies {
+    implementation libs.appcompat
+    implementation libs.material
+    implementation libs.activity
+    implementation libs.constraintlayout
+    implementation("com.android.volley:volley:1.2.1")
+    testImplementation libs.junit
+    androidTestImplementation libs.ext.junit
+    androidTestImplementation libs.espresso.core
+}

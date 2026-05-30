@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/arka_plan"
+    android:padding="24dp"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="E-Postanı Kontrol Et!"
+        android:textColor="@color/yazio_yesili"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:id="@+id/textDogrulamaBilgi"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ornek@mail.com adresine 6 haneli bir doğrulama kodu gönderdik. Lütfen aşağıya girin."
+        android:textColor="@color/yazi_gri"
+        android:textSize="16sp"
+        android:textAlignment="center"
+        android:layout_marginBottom="32dp"/>
+
+    <EditText
+        android:id="@+id/editDogrulamaKodu"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:hint="000000"
+        android:textColorHint="@color/yazi_gri"
+        android:textColor="@color/yazi_beyaz"
+        android:backgroundTint="@color/yazio_yesili"
+        android:inputType="number"
+        android:maxLength="6"
+        android:textSize="32sp"
+        android:textAlignment="center"
+        android:letterSpacing="0.5"
+        android:layout_marginBottom="24dp"/>
+
+    <Button
+        android:id="@+id/btnKoduOnayla"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Kodu Onayla"
+        android:textColor="@color/yazi_beyaz"
+        android:backgroundTint="#3498DB"
+        android:textSize="18sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/textTekrarGonder"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Kodu tekrar gönder"
+        android:textColor="@color/yazio_yesili"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginTop="24dp"
+        android:padding="8dp"/>
+
+</LinearLayout>
